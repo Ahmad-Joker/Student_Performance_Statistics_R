@@ -1,0 +1,6 @@
+"Variable","Allowed_Range","Observed_Min","Observed_Max","Invalid_Count"
+"age","15 to 22",15,22,0
+"absences","0 to 93",0,32,0
+"G1","0 to 20",0,19,0
+"G2","0 to 20",0,19,0
+"G3","0 to 20",0,19,0

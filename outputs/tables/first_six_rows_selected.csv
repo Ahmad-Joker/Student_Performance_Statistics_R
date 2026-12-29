@@ -1,0 +1,7 @@
+"","school","sex","age","guardian","Mjob","absences","G1","G2","G3"
+"1","GP","F",18,"mother","at_home",4,0,11,11
+"2","GP","F",17,"father","at_home",2,9,11,11
+"3","GP","F",15,"mother","at_home",6,12,13,12
+"4","GP","F",15,"mother","health",0,14,14,14
+"5","GP","F",16,"father","other",0,11,13,13
+"6","GP","M",16,"mother","services",6,12,12,13

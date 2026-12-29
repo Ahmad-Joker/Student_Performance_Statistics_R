@@ -1,0 +1,4 @@
+"Method","Test_Statistic","P_Value","Decision"
+"z-test (conventional SE)",5.2801,"1.291e-07","Reject H0"
+"z-test (SE with FPC)",5.7409,"9.417e-09","Reject H0"
+"t-test cross-check (t.test)",5.2801,"7.655e-07","Reject H0"

@@ -1,0 +1,345 @@
+R version 4.6.2 (2026-10-29 ucrt) 
+
+The dataset was imported as an object of class: data.frame 
+
+----- First six observations -----
+  school sex age address famsize Pstatus Medu Fedu     Mjob     Fjob     reason guardian traveltime studytime failures
+1     GP   F  18       U     GT3       A    4    4  at_home  teacher     course   mother          2         2        0
+2     GP   F  17       U     GT3       T    1    1  at_home    other     course   father          1         2        0
+3     GP   F  15       U     LE3       T    1    1  at_home    other      other   mother          1         2        0
+4     GP   F  15       U     GT3       T    4    2   health services       home   mother          1         3        0
+5     GP   F  16       U     GT3       T    3    3    other    other       home   father          1         2        0
+6     GP   M  16       U     LE3       T    4    3 services    other reputation   mother          1         2        0
+  schoolsup famsup paid activities nursery higher internet romantic famrel freetime goout Dalc Walc health absences G1
+1       yes     no   no         no     yes    yes       no       no      4        3     4    1    1      3        4  0
+2        no    yes   no         no      no    yes      yes       no      5        3     3    1    1      3        2  9
+3       yes     no   no         no     yes    yes      yes       no      4        3     2    2    3      3        6 12
+4        no    yes   no        yes     yes    yes      yes      yes      3        2     2    1    1      5        0 14
+5        no    yes   no         no     yes    yes       no       no      4        3     2    1    2      5        0 11
+6        no    yes   no        yes     yes    yes      yes       no      5        4     2    1    2      5        6 12
+  G2 G3
+1 11 11
+2 11 11
+3 13 12
+4 14 14
+5 13 13
+6 12 13
+
+----- Last six observations -----
+    school sex age address famsize Pstatus Medu Fedu     Mjob     Fjob     reason guardian traveltime studytime
+644     MS   F  18       R     GT3       T    4    4  teacher  at_home reputation   mother          3         1
+645     MS   F  19       R     GT3       T    2    3 services    other     course   mother          1         3
+646     MS   F  18       U     LE3       T    3    1  teacher services     course   mother          1         2
+647     MS   F  18       U     GT3       T    1    1    other    other     course   mother          2         2
+648     MS   M  17       U     LE3       T    3    1 services services     course   mother          2         1
+649     MS   M  18       R     LE3       T    3    2 services    other     course   mother          3         1
+    failures schoolsup famsup paid activities nursery higher internet romantic famrel freetime goout Dalc Walc health
+644        0        no    yes   no        yes     yes    yes      yes      yes      4        4     3    2    2      5
+645        1        no     no   no        yes      no    yes      yes       no      5        4     2    1    2      5
+646        0        no    yes   no         no     yes    yes      yes       no      4        3     4    1    1      1
+647        0        no     no   no        yes     yes    yes       no       no      1        1     1    1    1      5
+648        0        no     no   no         no      no    yes      yes       no      2        4     5    3    4      2
+649        0        no     no   no         no      no    yes      yes       no      4        4     1    3    4      5
+    absences G1 G2 G3
+644        4  7  9 10
+645        4 10 11 10
+646        4 15 15 16
+647        6 11 12  9
+648        6 10 10 10
+649        4 10 11 11
+
+Dimensions (rows, columns): 649 33 
+
+----- Structure of the dataset -----
+'data.frame':	649 obs. of  33 variables:
+ $ school    : chr  "GP" "GP" "GP" "GP" ...
+ $ sex       : chr  "F" "F" "F" "F" ...
+ $ age       : int  18 17 15 15 16 16 16 17 15 15 ...
+ $ address   : chr  "U" "U" "U" "U" ...
+ $ famsize   : chr  "GT3" "GT3" "LE3" "GT3" ...
+ $ Pstatus   : chr  "A" "T" "T" "T" ...
+ $ Medu      : int  4 1 1 4 3 4 2 4 3 3 ...
+ $ Fedu      : int  4 1 1 2 3 3 2 4 2 4 ...
+ $ Mjob      : chr  "at_home" "at_home" "at_home" "health" ...
+ $ Fjob      : chr  "teacher" "other" "other" "services" ...
+ $ reason    : chr  "course" "course" "other" "home" ...
+ $ guardian  : chr  "mother" "father" "mother" "mother" ...
+ $ traveltime: int  2 1 1 1 1 1 1 2 1 1 ...
+ $ studytime : int  2 2 2 3 2 2 2 2 2 2 ...
+ $ failures  : int  0 0 0 0 0 0 0 0 0 0 ...
+ $ schoolsup : chr  "yes" "no" "yes" "no" ...
+ $ famsup    : chr  "no" "yes" "no" "yes" ...
+ $ paid      : chr  "no" "no" "no" "no" ...
+ $ activities: chr  "no" "no" "no" "yes" ...
+ $ nursery   : chr  "yes" "no" "yes" "yes" ...
+ $ higher    : chr  "yes" "yes" "yes" "yes" ...
+ $ internet  : chr  "no" "yes" "yes" "yes" ...
+ $ romantic  : chr  "no" "no" "no" "yes" ...
+ $ famrel    : int  4 5 4 3 4 5 4 4 4 5 ...
+ $ freetime  : int  3 3 3 2 3 4 4 1 2 5 ...
+ $ goout     : int  4 3 2 2 2 2 4 4 2 1 ...
+ $ Dalc      : int  1 1 2 1 1 1 1 1 1 1 ...
+ $ Walc      : int  1 1 3 1 2 2 1 1 1 1 ...
+ $ health    : int  3 3 3 5 5 5 3 1 1 5 ...
+ $ absences  : int  4 2 6 0 0 6 0 2 0 0 ...
+ $ G1        : int  0 9 12 14 11 12 13 10 15 12 ...
+ $ G2        : int  11 11 13 14 13 12 12 13 16 12 ...
+ $ G3        : int  11 11 12 14 13 13 13 13 17 13 ...
+
+----- Column names -----
+ [1] "school"     "sex"        "age"        "address"    "famsize"    "Pstatus"    "Medu"       "Fedu"      
+ [9] "Mjob"       "Fjob"       "reason"     "guardian"   "traveltime" "studytime"  "failures"   "schoolsup" 
+[17] "famsup"     "paid"       "activities" "nursery"    "higher"     "internet"   "romantic"   "famrel"    
+[25] "freetime"   "goout"      "Dalc"       "Walc"       "health"     "absences"   "G1"         "G2"        
+[33] "G3"        
+
+----- Variable type table -----
+     Variable   R_Class             Statistical_Type
+1      school character Categorical (nominal/binary)
+2         sex character Categorical (nominal/binary)
+3         age   integer                    Numerical
+4     address character Categorical (nominal/binary)
+5     famsize character Categorical (nominal/binary)
+6     Pstatus character Categorical (nominal/binary)
+7        Medu   integer      Ordinal (integer-coded)
+8        Fedu   integer      Ordinal (integer-coded)
+9        Mjob character Categorical (nominal/binary)
+10       Fjob character Categorical (nominal/binary)
+11     reason character Categorical (nominal/binary)
+12   guardian character Categorical (nominal/binary)
+13 traveltime   integer      Ordinal (integer-coded)
+14  studytime   integer      Ordinal (integer-coded)
+15   failures   integer      Ordinal (integer-coded)
+16  schoolsup character Categorical (nominal/binary)
+17     famsup character Categorical (nominal/binary)
+18       paid character Categorical (nominal/binary)
+19 activities character Categorical (nominal/binary)
+20    nursery character Categorical (nominal/binary)
+21     higher character Categorical (nominal/binary)
+22   internet character Categorical (nominal/binary)
+23   romantic character Categorical (nominal/binary)
+24     famrel   integer      Ordinal (integer-coded)
+25   freetime   integer      Ordinal (integer-coded)
+26      goout   integer      Ordinal (integer-coded)
+27       Dalc   integer      Ordinal (integer-coded)
+28       Walc   integer      Ordinal (integer-coded)
+29     health   integer      Ordinal (integer-coded)
+30   absences   integer                    Numerical
+31         G1   integer                    Numerical
+32         G2   integer                    Numerical
+33         G3   integer                    Numerical
+
+----- Statistical summary of the original dataset -----
+       school           sex           age             address         famsize         Pstatus         Medu      
+ Length   :649   Length   :649   Min.   :15.00   Length   :649   Length   :649   Length   :649   Min.   :0.000  
+ N.unique :  2   N.unique :  2   1st Qu.:16.00   N.unique :  2   N.unique :  2   N.unique :  2   1st Qu.:2.000  
+ N.blank  :  0   N.blank  :  0   Median :17.00   N.blank  :  0   N.blank  :  0   N.blank  :  0   Median :2.000  
+ Min.nchar:  2   Min.nchar:  1   Mean   :16.74   Min.nchar:  1   Min.nchar:  3   Min.nchar:  1   Mean   :2.515  
+ Max.nchar:  2   Max.nchar:  1   3rd Qu.:18.00   Max.nchar:  1   Max.nchar:  3   Max.nchar:  1   3rd Qu.:4.000  
+                                 Max.   :22.00                                                   Max.   :4.000  
+      Fedu              Mjob            Fjob           reason         guardian     traveltime      studytime    
+ Min.   :0.000   Length   :649   Length   :649   Length   :649   Length   :649   Min.   :1.000   Min.   :1.000  
+ 1st Qu.:1.000   N.unique :  5   N.unique :  5   N.unique :  4   N.unique :  3   1st Qu.:1.000   1st Qu.:1.000  
+ Median :2.000   N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0   Median :1.000   Median :2.000  
+ Mean   :2.307   Min.nchar:  5   Min.nchar:  5   Min.nchar:  4   Min.nchar:  5   Mean   :1.569   Mean   :1.931  
+ 3rd Qu.:3.000   Max.nchar:  8   Max.nchar:  8   Max.nchar: 10   Max.nchar:  6   3rd Qu.:2.000   3rd Qu.:2.000  
+ Max.   :4.000                                                                   Max.   :4.000   Max.   :4.000  
+    failures          schoolsup         famsup           paid         activities       nursery          higher   
+ Min.   :0.0000   Length   :649   Length   :649   Length   :649   Length   :649   Length   :649   Length   :649  
+ 1st Qu.:0.0000   N.unique :  2   N.unique :  2   N.unique :  2   N.unique :  2   N.unique :  2   N.unique :  2  
+ Median :0.0000   N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0  
+ Mean   :0.2219   Min.nchar:  2   Min.nchar:  2   Min.nchar:  2   Min.nchar:  2   Min.nchar:  2   Min.nchar:  2  
+ 3rd Qu.:0.0000   Max.nchar:  3   Max.nchar:  3   Max.nchar:  3   Max.nchar:  3   Max.nchar:  3   Max.nchar:  3  
+ Max.   :3.0000                                                                                                  
+      internet        romantic       famrel         freetime        goout            Dalc            Walc     
+ Length   :649   Length   :649   Min.   :1.000   Min.   :1.00   Min.   :1.000   Min.   :1.000   Min.   :1.00  
+ N.unique :  2   N.unique :  2   1st Qu.:4.000   1st Qu.:3.00   1st Qu.:2.000   1st Qu.:1.000   1st Qu.:1.00  
+ N.blank  :  0   N.blank  :  0   Median :4.000   Median :3.00   Median :3.000   Median :1.000   Median :2.00  
+ Min.nchar:  2   Min.nchar:  2   Mean   :3.931   Mean   :3.18   Mean   :3.185   Mean   :1.502   Mean   :2.28  
+ Max.nchar:  3   Max.nchar:  3   3rd Qu.:5.000   3rd Qu.:4.00   3rd Qu.:4.000   3rd Qu.:2.000   3rd Qu.:3.00  
+                                 Max.   :5.000   Max.   :5.00   Max.   :5.000   Max.   :5.000   Max.   :5.00  
+     health         absences            G1             G2              G3       
+ Min.   :1.000   Min.   : 0.000   Min.   : 0.0   Min.   : 0.00   Min.   : 0.00  
+ 1st Qu.:2.000   1st Qu.: 0.000   1st Qu.:10.0   1st Qu.:10.00   1st Qu.:10.00  
+ Median :4.000   Median : 2.000   Median :11.0   Median :11.00   Median :12.00  
+ Mean   :3.536   Mean   : 3.659   Mean   :11.4   Mean   :11.57   Mean   :11.91  
+ 3rd Qu.:5.000   3rd Qu.: 6.000   3rd Qu.:13.0   3rd Qu.:13.00   3rd Qu.:14.00  
+ Max.   :5.000   Max.   :32.000   Max.   :19.0   Max.   :19.00   Max.   :19.00  
+
+Total missing values: 0 
+Rows containing at least one missing value: 0 
+    school        sex        age    address    famsize    Pstatus       Medu       Fedu       Mjob       Fjob 
+         0          0          0          0          0          0          0          0          0          0 
+    reason   guardian traveltime  studytime   failures  schoolsup     famsup       paid activities    nursery 
+         0          0          0          0          0          0          0          0          0          0 
+    higher   internet   romantic     famrel   freetime      goout       Dalc       Walc     health   absences 
+         0          0          0          0          0          0          0          0          0          0 
+        G1         G2         G3 
+         0          0          0 
+No missing values were found, so no missing-value treatment was required. 
+
+Number of fully duplicated rows: 0 
+No duplicated rows were found, so no rows were removed. 
+
+----- Validation of variable ranges -----
+  Variable Allowed_Range Observed_Min Observed_Max Invalid_Count
+1      age      15 to 22           15           22             0
+2 absences       0 to 93            0           32             0
+3       G1       0 to 20            0           19             0
+4       G2       0 to 20            0           19             0
+5       G3       0 to 20            0           19             0
+All values are inside their documented ranges, so no rows were removed. 
+Students with a final grade (G3) of 0: 15 - kept, because 0 is a valid grade in the data dictionary.
+
+----- Number of groups in each categorical variable -----
+    school        sex    address    famsize    Pstatus       Mjob       Fjob     reason   guardian  schoolsup 
+         2          2          2          2          2          5          5          4          3          2 
+    famsup       paid activities    nursery     higher   internet   romantic 
+         2          2          2          2          2          2          2 
+
+Levels of guardian: father mother other 
+
+----- Cleaning summary -----
+                                   Item Value
+1       Original number of observations   649
+2          Original number of variables    33
+3              Number of missing values     0
+4 Number of duplicated records detected     0
+5 Number of invalid (out-of-range) rows     0
+6        Number of observations removed     0
+7          Final number of observations   649
+8             Final number of variables    33
+
+The cleaned dataset satisfies all four dataset requirements.
+
+----- Testing the mode function -----
+[1] "2"
+[1] "1, 2"
+[1] "No mode (all values equally frequent)"
+
+----- Descriptive statistics summary table (G1, G2, G3) -----
+                  Variable   Mean Median Mode Mode_Frequency Minimum Maximum Range Variance Std_Deviation Q1 Q3 IQR
+1  G1 (first-period grade) 11.399     11   10             95       0      19    19    7.536         2.745 10 13   3
+2 G2 (second-period grade) 11.570     11   11            103       0      19    19    8.489         2.914 10 13   3
+3         G3 (final grade) 11.906     12   11            104       0      19    19   10.437         3.231 10 14   4
+          Variable   Mean Median Mode Mode_Frequency Minimum Maximum Range Variance Std_Deviation Q1 Q3 IQR
+1      age (years) 16.744     17   17            179      15      22     7    1.484         1.218 16 18   2
+2 absences (count)  3.659      2    0            244       0      32    32   21.537         4.641  0  6   6
+
+----- Worked calculation for G3 -----
+n = 649 | sum = 7727 | mean = 11.9060 
+Sum of squared deviations = 6763.2666 | variance = 10.4371 | sd = 3.2307 
+Median position = 325 | median = 12 
+Q1 position = 163 | Q1 = 10 | Q3 position = 487 | Q3 = 14 
+
+----- Frequency distribution of guardian -----
+  Category Frequency Relative_Frequency Percentage_Frequency
+1   father       153             0.2357                23.57
+2   mother       455             0.7011                70.11
+3    other        41             0.0632                 6.32
+4    Total       649             1.0000               100.00
+Most frequent guardian category: mother 
+
+Number of box plot outliers (1.5 x IQR rule):
+G1 G2 G3 
+16 25 16 
+  Variable Lower_Fence Upper_Fence Outliers
+1       G1         5.5        17.5       16
+2       G2         5.5        17.5       25
+3       G3         4.0        20.0       16
+
+----- Large sample statistics (G3) -----
+N = 649 | n = 100 | mean = 11.6500 | variance = 9.7652 | sd = 3.1249 
+SE = 0.3125 | n/N = 0.1541 | FPC = 0.9197 | SE with FPC = 0.2874 
+
+----- Large sample confidence intervals (conventional) -----
+  Confidence_Level Critical_Value Standard_Error Margin_of_Error Lower_Limit Upper_Limit  Width
+1              95%         1.9600         0.3125          0.6125     11.0375     12.2625 1.2249
+2              99%         2.5758         0.3125          0.8049     10.8451     12.4549 1.6099
+
+----- Large sample confidence intervals (finite population correction) -----
+  Confidence_Level Critical_Value Standard_Error Margin_of_Error Lower_Limit Upper_Limit  Width
+1              95%         1.9600         0.2874          0.5633     11.0867     12.2133 1.1266
+2              99%         2.5758         0.2874          0.7403     10.9097     12.3903 1.4806
+The 99% interval is 1.3142 times as wide as the 95% interval.
+Dataset mean of G3 = 11.9060 | inside 95% CI: TRUE | inside 99% CI: TRUE 
+
+----- Large sample hypothesis test (z-test) -----
+z = 5.2801 | critical values = +/- 1.9600 | p-value = 1.291e-07 | decision: Reject H0 
+With FPC: z = 5.7409 | p-value = 9.417e-09 | decision: Reject H0 
+
+Cross-check with t.test() on the large sample:
+
+	One Sample t-test
+
+data:  large_g3
+t = 5.2801, df = 99, p-value = 7.655e-07
+alternative hypothesis: true mean is not equal to 10
+95 percent confidence interval:
+ 11.02995 12.27005
+sample estimates:
+mean of x 
+    11.65 
+
+                       Method Test_Statistic   P_Value  Decision
+1    z-test (conventional SE)         5.2801 1.291e-07 Reject H0
+2        z-test (SE with FPC)         5.7409 9.417e-09 Reject H0
+3 t-test cross-check (t.test)         5.2801 7.655e-07 Reject H0
+
+----- Small sample statistics (G3) -----
+Values: 8 8 8 10 10 10 11 11 11 12 12 13 13 14 14 15 15 15 16 16 
+n = 20 | mean = 12.1000 | variance = 6.9368 | sd = 2.6338 | SE = 0.5889 | df = 19 
+
+	Shapiro-Wilk normality test
+
+data:  small_g3
+W = 0.93503, p-value = 0.1928
+
+Box plot outliers in the small sample: none 
+No significant departure from normality was detected (this does not prove normality). 
+
+	One Sample t-test
+
+data:  small_g3
+t = 3.5658, df = 19, p-value = 0.002063
+alternative hypothesis: true mean is not equal to 10
+95 percent confidence interval:
+ 10.86735 13.33265
+sample estimates:
+mean of x 
+     12.1 
+
+Manual: t = 3.5658 | df = 19 | p = 0.0021 | 95% CI = [ 10.8673 , 13.3327 ] | decision: Reject H0 
+                        Item  Manual  t.test
+1            Sample size (n)      20       -
+2                Sample mean 12.1000 12.1000
+3  Sample standard deviation  2.6338       -
+4             Standard error  0.5889  0.5889
+5         Degrees of freedom      19      19
+6           t critical value  2.0930       -
+7            Margin of error  1.2327       -
+8                Lower limit 10.8673 10.8673
+9                Upper limit 13.3327 13.3327
+10                     Width  2.4653       -
+              Method t_Statistic df P_Value  Decision
+1 Manual calculation      3.5658 19  0.0021 Reject H0
+2  Built-in t.test()      3.5658 19  0.0021 Reject H0
+
+----- Large vs small sample comparison -----
+                     Measure        Large_Sample       Small_Sample
+1            Sample size (n)                 100                 20
+2                Random seed                  42                123
+3                Sample mean             11.6500            12.1000
+4  Sample standard deviation              3.1249             2.6338
+5             Standard error              0.3125             0.5889
+6          Distribution used Standard normal (z)        Student's t
+7       Critical value (95%)              1.9600             2.0930
+8         Degrees of freedom      Not applicable                 19
+9      Margin of error (95%)              0.6125             1.2327
+10   95% confidence interval  [11.0375, 12.2625] [10.8673, 13.3327]
+11            CI width (95%)              1.2249             2.4653
+12            Test statistic          z = 5.2801         t = 3.5658
+13                   P-value           1.291e-07             0.0021
+14   Decision (alpha = 0.05)           Reject H0          Reject H0
+
+ALL VERIFICATION CHECKS PASSED.

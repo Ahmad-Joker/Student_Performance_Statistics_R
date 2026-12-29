@@ -1,0 +1,137 @@
+Project Objective
+The objective of this project is to apply descriptive and inferential statistical techniques to a real-world dataset using R.
+
+Dataset Requirements
+Choose any real-world dataset that satisfies the following requirements:
+
+* Contains at least 200 observations after data cleaning.
+* Contains at least 5 numerical columns.
+* Contains at least 2 categorical columns.
+* Contains at least one categorical variable with three or more groups.
+
+
+Possible dataset domains include healthcare, education, sports, finance, transportation, environmental science, and customer behavior.
+
+Part 1: Descriptive Statistics
+1.1. Data Exploration and Cleaning
+
+* Import the dataset into R.
+* Display the first and last six observations.
+* Display the dimensions and structure of the dataset.
+* Identify the data type of each variable.
+* Check for missing values and handle them appropriately.
+* Check for duplicated records and handle them if necessary.
+* Provide a statistical summary of the dataset.
+* Explain the data-cleaning techniques used.
+
+
+1.2. Measures of Central Tendency and Dispersion
+For at least three numerical columns, calculate the following:
+
+* Mean.
+* Median.
+* Mode.
+* Range.
+* Variance.
+* Standard deviation.
+* First and third quartiles (Q1 and Q3).
+* Interquartile range (IQR).
+
+Present the calculated values in a summary table
+
+1.3. Frequency Distribution
+Select one categorical column and perform the following:
+
+* Construct a frequency distribution table.
+* Calculate the relative frequency.
+* Calculate the percentage frequency.
+* Identify the most frequent category.
+* Construct a bar chart.
+* Construct a pie chart.
+
+
+1.4. Data Visualization
+Construct the following visualizations:
+
+* Histograms for at least two numerical columns.
+* Box plots for at least three numerical columns.
+
+
+Part 2: Inferential Statistics
+
+* Using the same cleaned dataset, perform the following statistical analyses.
+* Use random sampling without replacement and specify a random seed using the set.seed() function to ensure reproducibility.
+* Unless otherwise specified, use a significance level of 0.05 and a confidence level of 95%.
+
+2.1. Large Sample Analysis (n = 100)
+Randomly select a sample of 100 observations from your dataset and perform the following:
+A. Confidence Interval Estimation
+
+* Calculate the 95% confidence interval for the population mean of one numerical variable.
+* Calculate the 99% confidence interval for the same variable.
+* Compare the widths of both confidence intervals and explain the difference.
+
+B. Hypothesis Testing for One Population Mean
+
+* Select a numerical variable.
+* Specify a meaningful hypothesized population mean.
+* Perform an appropriate hypothesis test.
+* Interpret the obtained results.
+
+
+2.2. Small Sample Analysis (n = 20)
+Randomly select a sample of 20 observations from your dataset and perform the following:
+
+1. Confidence Interval Estimation
+
+* Calculate the 95% confidence interval for the population mean using Student's t-distribution, where appropriate.
+* Interpret the obtained confidence interval.
+
+
+2. Hypothesis Testing for the Population Mean
+
+* Specify a hypothesized population mean.
+* Perform a one-sample t-test, provided its assumptions are satisfied.
+* Interpret the obtained results.
+
+
+Part 3: Project Documentation
+Prepare a professional report containing the following sections:
+3.1. Introduction
+
+* Project title.
+* Project objective.
+* Dataset description.
+* Dataset source.
+* Number of observations and variables.
+* Description of the selected variables.
+
+3.2. Data Preprocessing
+
+* Data-cleaning techniques.
+* Dataset dimensions before and after preprocessing.
+
+3.3. Descriptive Statistics
+
+* Summary tables of the calculated statistical measures.
+* Frequency distribution tables.
+* Bar charts.
+* Pie charts.
+* Histograms.
+* Box plots.
+
+3.4. Inferential Statistics
+
+* Confidence interval calculations.
+* Hypothesis testing procedures.
+* Statistical test results and p-values.
+* Comparison between large and small samples.
+* Interpretation of statistical findings.
+
+
+
+Plagiarism Penalty
+Please be warned that Plagiarism in any form will be harshly penalized. All submitted answers must be your own work.
+
+Deliverables & Submission Policy
+-	Please submit your report (.pdf) and your R Code on classroom.

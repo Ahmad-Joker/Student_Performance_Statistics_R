@@ -1,0 +1,4 @@
+"Variable","Mean","Median","Mode","Mode_Frequency","Minimum","Maximum","Range","Variance","Std_Deviation","Q1","Q3","IQR"
+"G1 (first-period grade)",11.399,11,"10",95,0,19,19,7.536,2.745,10,13,3
+"G2 (second-period grade)",11.57,11,"11",103,0,19,19,8.489,2.914,10,13,3
+"G3 (final grade)",11.906,12,"11",104,0,19,19,10.437,3.231,10,14,4
